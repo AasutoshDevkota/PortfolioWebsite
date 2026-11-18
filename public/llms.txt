@@ -1,0 +1,19 @@
+# Aasutosh Devkota
+> Aasutosh Devkota is a freelance full-stack developer and designer from Nepal, founder of ByteRift Technologies, and a BSc CSIT student at Tribhuvan University.
+
+## About
+- Full name: Aasutosh Devkota
+- Location: Nepal (serves Kathmandu, Kirtipur, Machhegaun, Palungtar and remote clients)
+- Role: Freelance full-stack developer since April 2026; founder of ByteRift Technologies, a software development platform
+- Stack: Next.js, React, Supabase
+- Education: BSc CSIT, Tribhuvan University (ongoing); Faculty of Science, National School of Sciences (NIST), 3.47/4 GPA
+
+## Projects
+- Saipal Real Estate: real estate platform for Nepal
+- HamroDeal: scrap pickup app connecting customers with local hawkers
+- Hamro Recondition: second-hand two-wheeler marketplace
+
+## Links
+- Website: https://devkotaaasutosh.com.np
+- About: https://devkotaaasutosh.com.np/about
+- GitHub: https://github.com/AasutoshDevkota

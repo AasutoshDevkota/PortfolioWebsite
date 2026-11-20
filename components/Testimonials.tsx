@@ -83,7 +83,7 @@ export default function Testimonials() {
   return (
     <section
       id="testimonials"
-      className="mx-auto w-full max-w-[1800px] px-3 py-4 md:px-5"
+      className="mx-auto w-full max-w-[1200px] px-3 py-4 md:px-5"
     >
       <div className="relative grid min-h-[650px] overflow-hidden rounded-[36px] border border-[#F0EFED] bg-white shadow-[0_8px_35px_rgba(0,0,0,0.035)] lg:grid-cols-[38%_62%]">
 
